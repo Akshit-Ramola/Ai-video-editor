@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Media folders: keep the folders, not the (large) videos
+Raw Footages/*
+!Raw Footages/.gitkeep
+References/*
+!References/.gitkeep
+Exports/*
+!Exports/.gitkeep
+
+# Render outputs and caches
+remotion/out/
+hyperframes/renders/
+hyperframes/.hyperframes/
+hyperframes/.thumbnails/
+
+# Media files anywhere
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+
+# OS / secrets
+.DS_Store
+Thumbs.db
+.env

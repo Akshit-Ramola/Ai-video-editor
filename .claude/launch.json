@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "remotion-studio",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "cd /d C:\\Users\\ADMIN\\Desktop\\Ai-video-editor\\remotion && npx remotion studio --port 3000 --no-open"],
+      "port": 3000
+    },
+    {
+      "name": "hyperframes-preview",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "cd /d C:\\Users\\ADMIN\\Desktop\\Ai-video-editor\\hyperframes && npx hyperframes preview --port 3002"],
+      "port": 3002
+    }
+  ]
+}
